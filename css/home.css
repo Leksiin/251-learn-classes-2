@@ -1,0 +1,146 @@
+.sec1{
+    background-image: url("../image/mnoga\ robux.jpg");
+    width: 100%;
+    height: 95vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    align-content: center;
+    text-align: center;
+}
+
+h1{
+    margin: 0;
+    font-size: 60px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+h1 > span{
+    color: red;
+    font-size: 90px;
+}
+.sec1 > p{
+    margin-bottom: 70px;
+}
+
+.sec1 > a > button{
+    background-color: red;
+    padding: 30px 60px;
+    border: 2px solid transparent;
+    border-radius: 5px;
+    font-size: 20px;
+    font-weight: 700;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.sec1 > a > button:hover{
+    background-color: white;
+    border: 2px solid grey;
+}
+
+.sec2{
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(0, 82, 0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.right-cont{
+    width: 25%;
+}
+.img1{
+    width: 35%;
+}
+
+.right-cont > p{
+    
+}
+
+.right-cont > h2{
+    font-size: 50px;
+    color: red;
+    text-transform: uppercase;
+    margin-top: 0px;
+}
+.right-cont > a > button{ 
+    background-color: red;
+    padding: 30px 120px;
+    border: 2px solid transparent;
+    border-radius: 5px;
+    font-size: 20px;
+    font-weight: 700;
+    transition: all 0.2s ease;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.right-cont > a > button:hover{
+    background-color: white;
+    border: 2px solid grey;
+}
+
+.img1{
+    margin: 50px;
+    border-radius: 15px;
+}
+
+.sec3{
+    width: 100%;
+    height: 60vh;
+    align-content: center;
+    text-align: center;
+    background-color: rgb(0, 82, 0);
+}
+
+.rev{
+    width: 98%;
+    height: 60vh;
+    margin: 0 auto;
+    background-color: white ;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(0, 82, 0);
+}
+
+.rev1{
+    width: 30%;
+    height: 50%;
+    background-color: white;
+    border-radius: 20px;
+    background-color: red;
+}
+
+.name{
+    width: 70%;
+    display: flex;
+    align-items: center;
+}
+
+.img2{
+    margin-right: 10px;
+    width: 70px;
+    height: 70px;
+    border-radius: 100%;
+    justify-content: center;
+}
+
+.star{
+    width: 30%;
+    justify-content: center;
+}
+
+.StarP{
+    font-weight: 700;
+    font-size: 125%;
+    letter-spacing: 2px;
+}
+.up-cont{
+    height: 25%;
+    width: 100%;
+    display: flex;
+}

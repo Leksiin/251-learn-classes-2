@@ -1,0 +1,29 @@
+.sec1{
+    background-color: green;
+    width: 100%;
+    border-top: 2px solid gray;
+    padding: 100px 0;
+}
+.columm{
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 100%;
+}
+.card{
+    width: 20%;
+    text-align: center;
+}
+.card > img{
+    width: 200px;
+    height: 200px;
+    border-radius: 100%;
+}
+.name{
+    font-size: 22px;
+    color: white;
+    font-weight: 700;
+    margin-bottom: 0;
+}

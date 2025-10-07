@@ -1,0 +1,48 @@
+a,p,h1,h2,h3,button{
+    text-decoration: none;
+    font-family: "Dela Gothic One", sans-serif;
+    text-transform: uppercase
+}
+
+body{
+    width: 100%;
+    margin: 0;
+}
+
+header{
+    background-color: rgb(160, 2, 2);
+    width: 100%;
+    height: 80px;
+    align-content: center;
+}
+.logo{
+    color: white;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+header > div > nav > a{
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    margin-left: 25px;
+    transition: all 0.1s ease;
+}
+
+header > div > nav > a:hover{
+    color: gray;    
+}
+
+header > nav{
+float: right;
+margin-right: 25px;
+}
+
+.header-cont{
+    width: 70%;
+    margin: 0 auto;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
